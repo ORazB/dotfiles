@@ -1,0 +1,86 @@
+# Matugen Material You theme for btop
+# Auto-generated from wallpaper colors
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#14121a"
+
+# Main text color
+theme[main_fg]="#e5e1eb"
+
+# Title color for boxes
+theme[title]="#e5e1eb"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#c8bfff"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#2a2931"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#c8bfff"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#928f9e"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#c9c4d5"
+
+# Background color of the percentage meters
+theme[meter_bg]="#201f26"
+
+# Misc colors for processes box including mini cpu graphs
+theme[proc_misc]="#c9c4d5"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#c8bfff"
+theme[mem_box]="#ffabee"
+theme[net_box]="#c8c0f5"
+theme[proc_box]="#e5deff"
+
+# Box divider line and small boxes line color
+theme[div_line]="#474553"
+
+# Temperature graph color (Green -> Yellow -> Red)
+theme[temp_start]="#ffabee"
+theme[temp_mid]="#c8c0f5"
+theme[temp_end]="#ffb4ab"
+
+# CPU graph colors (Primary gradient)
+theme[cpu_start]="#f4f2ff"
+theme[cpu_mid]="#c8bfff"
+theme[cpu_end]="#9c8cff"
+
+# Mem/Disk free meter (Tertiary gradient)
+theme[free_start]="#ff78e4"
+theme[free_mid]="#ffabee"
+theme[free_end]="#ffdef8"
+
+# Mem/Disk cached meter (Secondary gradient)
+theme[cached_start]="#a294ee"
+theme[cached_mid]="#c8c0f5"
+theme[cached_end]="#eeecfc"
+
+# Mem/Disk available meter (Primary fixed gradient)
+theme[available_start]="#bdabff"
+theme[available_mid]="#e5deff"
+theme[available_end]="#ffffff"
+
+# Mem/Disk used meter (Error gradient)
+theme[used_start]="#ff8678"
+theme[used_mid]="#ffb4ab"
+theme[used_end]="#ffe2de"
+
+# Download graph colors (Tertiary fixed gradient)
+theme[download_start]="#ffa4e4"
+theme[download_mid]="#ffd7f3"
+theme[download_end]="#ffffff"
+
+# Upload graph colors (Secondary fixed gradient)
+theme[upload_start]="#bdabff"
+theme[upload_mid]="#e5deff"
+theme[upload_end]="#ffffff"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#ffabee"
+theme[process_mid]="#c8bfff"
+theme[process_end]="#ffb4ab"
