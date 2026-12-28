@@ -1,0 +1,3 @@
+/* Zero the default element border width. Imported before common.rasi in
+ * every config that uses it, so only this global reset applies. */
+* { border-width: 0px; }

@@ -1,0 +1,140 @@
+/*
+ * Main application launcher
+ */
+
+configuration {
+    modi: "drun,run";
+    font: "Fira Sans 12";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    display-drun: "";
+    display-run: "";
+    drun-display-format: "{name}";
+    window-format: "{w} · {c} · {t}";
+    matching: "fuzzy";
+    disable-history: true;
+}
+
+@import "~/.cache/colors-rofi.rasi"
+@import "~/.config/rofi/border.rasi"
+
+window {
+    width: 480px;
+    x-offset: 0px;
+    y-offset: -100px;
+    location: center;
+    anchor: center;
+    padding: 6px;
+    background-color: @background;
+    border-radius: 12px;
+    enabled: true;
+    spacing: 0px;
+    margin: 0px;
+    transparency: "real";
+    cursor: "default";
+    fullscreen: false;
+}
+
+mainbox {
+    enabled: true;
+    spacing: 0px;
+    padding: 0px;
+    background-color: transparent;
+    children: ["banner", "inputbar", "listview"];
+}
+
+banner {
+    enabled: true;
+    spacing: 0px;
+    padding: 0px;
+    margin: 0px 0px 4px 0px;
+    background-color: transparent;
+    background-image: url("assets/search.jpg", height);
+    border-radius: 6px;
+    orientation: vertical;
+    children: [];
+    min-height: 56px;
+}
+
+inputbar {
+    enabled: true;
+    spacing: 8px;
+    padding: 10px 14px;
+    margin: 0px 0px 4px 0px;
+    border-radius: 6px;
+    background-color: @background-alt;
+    text-color: @foreground;
+    children: ["textbox-prompt-colon", "entry"];
+}
+
+textbox-prompt-colon {
+    str: "";
+    expand: false;
+    padding: 0px;
+    background-color: transparent;
+    text-color: @color4;
+}
+
+entry {
+    background-color: transparent;
+    text-color: @foreground;
+    cursor: text;
+    placeholder: "";
+    placeholder-color: @foreground;
+}
+
+listview {
+    enabled: true;
+    cycle: true;
+    dynamic: true;
+    scrollbar: false;
+    layout: vertical;
+    spacing: 2px;
+    padding: 0px;
+    margin: 0px;
+    columns: 1;
+    lines: 6;
+    background-color: transparent;
+    border: 0px;
+}
+
+element {
+    enabled: true;
+    padding: 8px 12px;
+    margin: 0px;
+    cursor: pointer;
+    background-color: transparent;
+    border-radius: 4px;
+    border: 0px;
+    text-color: @foreground;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element alternate.normal {
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element selected.normal {
+    background-color: @selected;
+    text-color: @onselected;
+}
+
+element-icon {
+    background-color: transparent;
+    text-color: inherit;
+    size: 24px;
+    cursor: inherit;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    cursor: inherit;
+    vertical-align: 0.5;
+    horizontal-align: 0.0;
+}
