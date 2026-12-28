@@ -1,0 +1,20 @@
+@import "colors.css";
+
+.navigation-sidebar {
+  background-color: @sidebar_bg_color;
+  color: @window_fg_color;
+}
+
+/* Hack: collapse the default headerbar/titlebar spacing (the large
+ * negative top margin pulls the window content up over it). Fragile
+ * against theme headerbar changes -- if titlebar spacing regresses
+ * after a theme update, revisit or remove these margins. */
+headbar.default-decoration {
+  margin-bottom: 50px;
+  margin-top: -100px;
+}
+
+window.csd,
+window.csd decoration {
+  box-shadow: none;
+}
