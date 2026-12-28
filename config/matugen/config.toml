@@ -1,0 +1,61 @@
+# Matugen theming pipeline.
+# Invoked by ~/.config/hypr/scripts/wallpaper.sh on wallpaper / colour-scheme changes. 
+# See README.md for template mappings and cache dependencies.
+[config]
+reload_apps = true
+
+[config.reload_apps_list]
+kitty = true
+gtk_theme = true
+
+[templates.kitty]
+input_path = '~/.config/matugen/templates/kitty-colors.conf'
+output_path = '~/.config/kitty/colors.conf'
+post_hook = "pgrep -x kitty && killall -SIGUSR1 kitty &"
+
+[templates.waybar]
+input_path = '~/.config/matugen/templates/colors.css'
+output_path = '~/.cache/colors-waybar.css'
+
+[templates.rofi]
+input_path = '~/.config/matugen/templates/colors-rofi.rasi'
+output_path = '~/.cache/colors-rofi.rasi'
+
+[templates.wlogout]
+input_path = '~/.config/matugen/templates/colors-wlogout.css'
+output_path = '~/.cache/colors-wlogout.css'
+
+# Consumed by ~/.config/hypr/hyprlock.conf ("source =" line).
+# (Hyprlock 0.9.8 only searches ~/.config/hypr/, not ~/.config/hyprlock/.)
+[templates.hyprlock-colors]
+input_path = '~/.config/matugen/templates/hyprlock-colors.conf'
+output_path = '~/.cache/hyprlock-colors.conf'
+
+[templates.swaync]
+input_path = '~/.config/matugen/templates/swaync-style.css'
+output_path = '~/.config/swaync/style.css'
+post_hook = "pgrep -x swaync && swaync-client -rs && swaync-client -R &"
+
+[templates.gtk3-colors]
+input_path = '~/.config/matugen/templates/gtk-3.0-colors.css'
+output_path = '~/.config/gtk-3.0/colors.css'
+post_hook = "~/.config/hypr/scripts/gtk.sh &"
+
+# GTK4 reads its colours directly; gtk.sh only syncs GTK3 settings.
+[templates.gtk4-colors]
+input_path = '~/.config/matugen/templates/gtk-4.0-colors.css'
+output_path = '~/.config/gtk-4.0/colors.css'
+
+# Only the .lua variant is used by Hyprland.
+[templates.colors-hyprland-lua]
+input_path = '~/.config/matugen/templates/colors-hyprland.lua'
+output_path = '~/.cache/colors-hyprland.lua'
+post_hook = "command -v hyprctl && hyprctl reload || true"
+
+[templates.btop]
+input_path = '~/.config/matugen/templates/btop.theme'
+output_path = '~/.config/btop/themes/matugen.theme'
+
+[templates.yazi]
+input_path = '~/.config/matugen/templates/yazi-theme.toml'
+output_path = '~/.config/yazi/theme.toml'
