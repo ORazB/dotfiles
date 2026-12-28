@@ -1,0 +1,123 @@
+# matugen theme for yazi
+
+[mgr]
+cwd = { fg = "#c8bfff" }
+
+# Hovered
+hovered = { reversed = true }
+preview_hovered = { underline = true }
+
+# Find
+find_keyword = { fg = "#ffabee", bold = true, italic = true }
+find_position = { fg = "#e5e1eb", bg = "reset", bold = true, italic = true }
+
+# Marker
+marker_copied = { fg = "#ffabee", bg = "#ffabee" }
+marker_cut = { fg = "#ffb4ab", bg = "#ffb4ab" }
+marker_marked = { fg = "#c8c0f5", bg = "#c8c0f5" }
+marker_selected = { fg = "#c8bfff", bg = "#c8bfff" }
+
+# Tab
+tab_active = { fg = "#e5e1eb", bg = "#201f26" }
+tab_inactive = { fg = "#c9c4d5", bg = "#1c1b22" }
+tab_width = 1
+
+# Count
+count_copied = { fg = "#fffcff", bg = "#8f2f85" }
+count_cut = { fg = "#ffdad6", bg = "#93000a" }
+count_selected = { fg = "#fffbff", bg = "#5543ba" }
+
+# Border
+border_symbol = "│"
+border_style = { fg = "#928f9e" }
+
+# Highlighting
+syntect_theme = ""
+
+[status]
+separator_open = ""
+separator_close = ""
+separator_style = { fg = "#928f9e", bg = "#928f9e" }
+
+# Mode
+mode_normal = { fg = "#2d0f93", bg = "#c8bfff", bold = true }
+mode_select = { fg = "#302a56", bg = "#c8c0f5", bold = true }
+mode_unset = { fg = "#5c0057", bg = "#ffabee", bold = true }
+
+# Progress
+progress_label = { fg = "#e5e1eb", bold = true }
+progress_normal = { fg = "#c8bfff", bg = "#201f26" }
+progress_error = { fg = "#ffb4ab", bg = "#201f26" }
+
+# Permissions
+permissions_t = { fg = "#ffabee" }
+permissions_r = { fg = "#c8bfff" }
+permissions_w = { fg = "#c8c0f5" }
+permissions_x = { fg = "#ffabee" }
+permissions_s = { fg = "#c9c4d5" }
+
+[select]
+border = { fg = "#c8bfff" }
+active = { fg = "#fffbff", bg = "#5543ba" }
+inactive = { fg = "#e5e1eb" }
+
+[input]
+border = { fg = "#c8bfff" }
+title = { fg = "#e5e1eb" }
+value = { fg = "#e5e1eb" }
+selected = { reversed = true }
+
+[completion]
+border = { fg = "#c8bfff" }
+active = { fg = "#fffbff", bg = "#5543ba" }
+inactive = { fg = "#e5e1eb" }
+
+# Icons
+icon_file = ""
+icon_folder = ""
+icon_command = ""
+
+[tasks]
+border = { fg = "#c8bfff" }
+title = { fg = "#e5e1eb" }
+hovered = { fg = "#fffbff", bg = "#5543ba" }
+
+[which]
+cols = 3
+mask = { bg = "#14121a" }
+cand = { fg = "#e5e1eb" }
+rest = { fg = "#c9c4d5" }
+desc = { fg = "#c9c4d5" }
+separator = "  "
+separator_style = { fg = "#474553" }
+
+[help]
+on = { fg = "#ffabee" }
+run = { fg = "#c8c0f5" }
+hovered = { reversed = true }
+footer = { fg = "#e5e1eb", bg = "#1c1b22" }
+
+[filetype]
+rules = [
+    # Images
+    { mime = "image/*", fg = "#c8c0f5" },
+
+    # Media
+    { mime = "video/*", fg = "#ffabee" },
+    { mime = "audio/*", fg = "#ffabee" },
+
+    # Archives
+    { mime = "application/*zip", fg = "#ffb4ab" },
+    { mime = "application/x-tar", fg = "#ffb4ab" },
+    { mime = "application/x-bzip*", fg = "#ffb4ab" },
+    { mime = "application/x-7z-compressed", fg = "#ffb4ab" },
+    { mime = "application/x-rar", fg = "#ffb4ab" },
+    { mime = "application/x-xz", fg = "#ffb4ab" },
+
+    # Documents
+    { mime = "application/pdf", fg = "#c8bfff" },
+
+    # Fallback
+    { name = "*", fg = "#e5e1eb" },
+    { name = "*/", fg = "#c8bfff" }
+]
